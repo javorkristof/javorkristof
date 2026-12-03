@@ -21,5 +21,5 @@ BSc Computer Science student at **Eötvös Loránd University (ELTE)** specializ
 ---
 
 ### 📬 Connect With Me
-* **LinkedIn:** [https://linkedin.com/in/your-profile-url](https://www.linkedin.com/in/j%C3%A1vor-krist%C3%B3f-0200023b5/)
+* **LinkedIn:** [Kristóf Jávor](https://www.linkedin.com/in/j%C3%A1vor-krist%C3%B3f-0200023b5/)
 * **Email:** [javorkri@gmail.com](mailto:javorkri@gmail.com)
